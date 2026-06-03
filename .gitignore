@@ -1,0 +1,9 @@
+# Archivos de compilación y distribución de NetBeans
+/build/
+/dist/
+/nbproject/private/
+
+# Archivos de sistema y logs
+*.log
+Thumbs.db
+.DS_Store
